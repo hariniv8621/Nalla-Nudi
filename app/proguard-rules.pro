@@ -1,0 +1,2 @@
+-keep class com.mindmatrix.nallanudi.data.remote.gemini.** { *; }
+-keep class com.google.firebase.** { *; }
